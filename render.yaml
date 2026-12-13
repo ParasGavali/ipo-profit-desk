@@ -1,0 +1,33 @@
+# Render blueprint for IPO Profit Desk.
+# Connect this repository in Render, then fill the secret values it prompts for.
+services:
+  - type: web
+    name: ipo-profit-desk
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_DB
+        value: ipo_profit_desk
+      - key: TRUST_PROXY
+        value: "true"
+      - key: ENABLE_SCHEDULER
+        value: "true"
+      - key: SYNC_INTERVAL_HOURS
+        value: "12"
+      - key: MONGODB_URI
+        sync: false
+      - key: ADMIN_USERNAME
+        value: admin
+      - key: ADMIN_PASSWORD_HASH
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: PUBLIC_BASE_URL
+        sync: false

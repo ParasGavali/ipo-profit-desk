@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Environment and secrets - never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.keystore
+*.jks
+keystore.properties
+release/
+signing/
+
+# Logs and runtime files
+logs/
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# Local database / dumps
+data/
+dump/
+*.bson
+*.gz
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Build output
+dist/
+build/
+coverage/
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/.idea/
+*.apk
+*.aab
+!android/app/release/*.apk

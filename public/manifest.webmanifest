@@ -1,0 +1,56 @@
+{
+  "id": "/",
+  "name": "IPO Profit Desk",
+  "short_name": "IPO Desk",
+  "description": "Track Indian IPOs, subscription and unofficial GMP, then calculate charges, tax reserve and real net profit across brokers.",
+  "start_url": "/#/ipos",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#070b13",
+  "theme_color": "#070b13",
+  "lang": "en-IN",
+  "dir": "ltr",
+  "categories": ["finance", "business", "productivity"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Calculator",
+      "short_name": "Calculator",
+      "url": "/#/calculator",
+      "description": "Calculate net IPO profit after charges and tax reserve"
+    },
+    {
+      "name": "Open IPOs",
+      "short_name": "IPOs",
+      "url": "/#/ipos?stage=open",
+      "description": "Issues currently accepting bids"
+    },
+    {
+      "name": "GMP tracker",
+      "short_name": "GMP",
+      "url": "/#/gmp",
+      "description": "Unofficial grey-market premium observations"
+    }
+  ]
+}
