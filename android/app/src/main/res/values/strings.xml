@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IPO Profit Desk</string>
+    <string name="no_app_for_link">No app can open this link.</string>
+    <string name="press_back_again">Press back again to exit</string>
+</resources>

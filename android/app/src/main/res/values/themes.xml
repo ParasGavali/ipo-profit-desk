@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark, no-action-bar shell. Matches the PWA background so there is no
+         white flash before the WebView paints. -->
+    <style name="Theme.IPOProfitDesk" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">@color/brand_gold</item>
+        <item name="android:colorPrimaryDark">@color/bg_edge</item>
+        <item name="android:colorAccent">@color/brand_gold</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg_edge</item>
+        <item name="android:navigationBarColor">@color/bg_edge</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowContentTransitions">false</item>
+    </style>
+
+    <!-- Cold-start theme: dark window with the launcher mark centred. -->
+    <style name="Theme.IPOProfitDesk.Splash" parent="@style/Theme.IPOProfitDesk">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:windowDisablePreview">false</item>
+    </style>
+</resources>

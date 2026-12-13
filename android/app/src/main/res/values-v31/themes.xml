@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+ splash screen: dark background and the same launcher mark,
+         so the cold start matches the app instead of flashing white. -->
+    <style name="Theme.IPOProfitDesk.Splash" parent="@style/Theme.IPOProfitDesk">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:windowSplashScreenBackground">@color/bg</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+    </style>
+</resources>

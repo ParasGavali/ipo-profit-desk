@@ -128,8 +128,7 @@ Then in a browser:
 
 The wrapper loads the deployed HTTPS URL; it does not bundle the web app.
 
-1. Set the URL in `android/app/src/main/res/values/strings.xml`
-   (`web_app_url`).
+1. Set the URL in `android/gradle.properties` (`webAppUrl`).
 2. Build from the `android/` folder with JDK 20:
 
    ```bash
@@ -146,6 +145,7 @@ The wrapper loads the deployed HTTPS URL; it does not bundle the web app.
 
 3. The APK is written to
    `android/app/build/outputs/apk/debug/app-debug.apk`.
+   Launcher icons are regenerated with `node scripts/generate-android-icons.js`.
 
 ### Release signing
 
